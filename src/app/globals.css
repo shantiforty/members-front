@@ -24,3 +24,137 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* tickets */
+.ticketing-page {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 0.7rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.ticketing-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.ticket-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.ticket-form label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.ticket-form input,
+.ticket-form select,
+.ticket-form textarea {
+  margin-top: 4px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.submit-button {
+  margin-top: 20px;
+  padding: 10px;
+  background: #9bacc0;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background: #005bb5;
+}
+
+.back-btn {
+  margin-top: 10px;
+  padding: 10px;
+  background: #e0e0e0;
+  color: #333;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.back-btn:hover {
+  background: #ccc;
+}
+
+.contributors-page {
+  background-color: #557696;
+}
+
+
+.navbar-left,
+.navbaradmin-left {
+  flex: 1;
+  gap: 1rem;
+}
+
+.navbar-center,
+.navbaradmin-center {
+  flex: 1;
+  justify-content: center;
+}
+
+.navbar-right,
+.navbaradmin-right {
+  flex: 1;
+  justify-content: flex-end;
+  gap: 1rem;
+  white-space: nowrap;
+}
+
+.navbar-logo,
+.navbaradmin-logo {
+  height: 40px;
+}
+
+.navbar h1,
+.navbaradmin h1 {
+  font-size: 1.25rem;
+  margin: 0;
+  font-weight: bold;
+}
+
+
+.navbar {
+  @apply bg-gray-800 p-4 sticky top-0 z-50
+}
+
+.cont-nav {
+  @apply container mx-auto flex flex-col md:flex-row items-center justify-between
+}
+
+.bar {
+  @apply flex items-center space-x-4 mb-2 md:mb-0
+}
+
+.directory {
+  @apply text-white text-2xl font-bold
+}
+
+.return-btn {
+  @apply bg-gray-500 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded
+}
+
+.search {
+  @apply w-full md:w-auto md:flex-grow md:max-w-md
+}
+
+.search-cont {
+  @apply w-full px-4 py-2 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-blue-500
+}
+
+/* gradient login */
+
+.login-bg {
+  @apply flex h-screen items-center justify-center bg-gradient-to-br from-black via-gray-600 to-white
+}
